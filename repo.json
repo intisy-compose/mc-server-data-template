@@ -1,0 +1,11 @@
+{
+  "format": 4,
+  "name": "mc-server-data-template",
+  "description": "Default Minecraft server data for game-compose; swap in your own with data.sh use mc",
+  "topics": [
+    "game-compose",
+    "game-server",
+    "server-data",
+    "template"
+  ]
+}
