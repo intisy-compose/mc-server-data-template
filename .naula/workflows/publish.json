@@ -1,0 +1,19 @@
+{
+  "jobs": {
+    "readme": {
+      "on": {
+        "push": [
+          "default"
+        ],
+        "manual": true
+      },
+      "needs": [
+        "change"
+      ],
+      "use": "readme",
+      "with": {
+        "repository": "intisy-compose/mc-server-data-template"
+      }
+    }
+  }
+}
